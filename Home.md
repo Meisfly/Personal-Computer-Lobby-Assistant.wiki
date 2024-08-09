@@ -1,0 +1,28 @@
+Welcome to the PCLA wiki!
+
+First of all this is my first time ever maintaining a github page, hope to god I can keep on doing so.
+
+Anyways now that that's out of the way, basically this page is just here to tell you what I'll be planning to recreate next, like how the global players have the advantage of seeing the next banner thanks to the JP servers. This should also work for me as an agenda on which students to do.
+
+For convenience purposes, for the students who have more than 1 variation, their classic cards will be tagged with (Base) so as to avoid any confusion.
+
+And another thing, you're ugl- I MEAN I'll begin with each student's base characters first, after I recreate everyone (and I sure hope I do) I'll then get to work on their variations.
+
+## Finished Characters
+* Prefect Team
+   * Hina (Base)
+   * Ako (Base)
+   * Iori (Base)
+   * Chinatsu (Base)
+
+## Hopefully Next...
+* Seminar
+   * Yuuka (Base)
+   * Noa (Base)
+   * Koyuki (Base)
+* Foreclosure Task Force/Countermeasures Committee
+   * Shiroko (Base) (DROP THE WOLFSEGGS TEEL BRO)
+   * Hoshino (Base)
+   * Ayane (Base)
+   * Serika (Base)
+   * Nonomi (Base)
