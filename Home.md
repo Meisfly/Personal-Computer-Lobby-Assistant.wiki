@@ -14,10 +14,11 @@ And another thing, you're ugl- I MEAN I'll begin with each student's base charac
    * Ako (Base)
    * Iori (Base)
    * Chinatsu (Base)
+* Seminar
+   * Yuuka (Base)
 
 ## Hopefully Next...
 * Seminar
-   * Yuuka (Base)
    * Noa (Base)
    * Koyuki (Base)
 * Foreclosure Task Force/Countermeasures Committee
