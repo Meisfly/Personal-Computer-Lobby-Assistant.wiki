@@ -16,13 +16,14 @@ And another thing, you're ugl- I MEAN I'll begin with each student's base charac
    * Chinatsu (Base)
 * Seminar
    * Yuuka (Base)
-   * Noa (Base) (Releasing)
+   * Noa (Base)
+* Foreclosure Task Force/Countermeasures Committee
+   * Shiroko (Base) (pls dont wolfsegg)
 
 ## Hopefully Next...
 * Seminar
    * Koyuki (Base) (needs sample of her sprite expressions in game, either via a video or I obtain her card)
 * Foreclosure Task Force/Countermeasures Committee
-   * Shiroko (Base) (DROP THE WOLFSEGGS TEEL BRO)
    * Hoshino (Base)
    * Ayane (Base)
    * Serika (Base)
