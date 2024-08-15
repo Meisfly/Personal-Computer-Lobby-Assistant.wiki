@@ -33,7 +33,7 @@ And another thing, you're ugl- I MEAN I'll begin with each student's base charac
    * Shimiko (Base)
 
 * Make-up Work Club/Supplemental Lessons Club
-   * Azusa (Base)
+   * Azusa (Base) (ᓀ‸ᓂ)
    * Hifumi (Base)
    * Koharu (Base)
    * Hanako (Base)
