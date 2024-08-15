@@ -20,11 +20,20 @@ And another thing, you're ugl- I MEAN I'll begin with each student's base charac
 * Foreclosure Task Force/Countermeasures Committee
    * Shiroko (Base) (pls dont wolfsegg)
    * Hoshino (Base)
+   * Ayane (Base)
+   * Serika (Base)
+   * Nonomi (Base)
 
 ## Hopefully Next...
 * Seminar
    * Koyuki (Base) (needs sample of her sprite expressions in game, either via a video or I obtain her card, this should be the case for characters I have to recreate despite them being on this list)
-* Foreclosure Task Force/Countermeasures Committee
-   * Ayane (Base)
-   * Serika (Base)
-   * Nonomi (Base)
+
+* Library Committee
+   * Ui (Base)
+   * Shimiko (Base)
+
+* Make-up Work Club/Supplemental Lessons Club
+   * Azusa (Base)
+   * Hifumi (Base)
+   * Koharu (Base)
+   * Hanako (Base)
