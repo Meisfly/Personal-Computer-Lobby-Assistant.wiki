@@ -30,8 +30,9 @@ And another thing, you're ugl- I MEAN I'll begin with each student's base charac
 ## Hopefully Next...
 * Seminar
    * Koyuki (Base) (needs sample of her sprite expressions in game, either via a video or I obtain her card, this should be the case for characters I have to recreate despite them being on this list)
-* Make-up Work Club/Supplemental Lessons Club
-   * Azusa (Base) (ᓀ‸ᓂ)
-   * Hifumi (Base)
-   * Koharu (Base)
-   * Hanako (Base)
+* Justice Task Force / Justice Realization Committee 
+   * Tsurugi (Base)
+   * Hasumi (Base) (lock your fridges fellas)
+   * Ichika (Base)
+   * Mashiro (Base)
+ - Switched from Make-up Work Club to Justice Task Force due to the fact that I myself lack the units except for Hanako (Base), like Koyuki, I need at the least a video or the student herself of her lobby dialogue so I can properly replicate their expressions and see if certain lines are separate or not.
