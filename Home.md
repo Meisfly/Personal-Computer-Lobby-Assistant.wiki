@@ -26,12 +26,13 @@ And another thing, you're ugl- I MEAN I'll begin with each student's base charac
 * Library Committee
    * Ui (Base)
    * Shimiko (Base)
+* Justice Task Force / Justice Realization Committee
+   * Tsurugi (Base)
 
 ## Hopefully Next...
 * Seminar
    * Koyuki (Base) (needs sample of her sprite expressions in game, either via a video or I obtain her card, this should be the case for characters I have to recreate despite them being on this list)
 * Justice Task Force / Justice Realization Committee 
-   * Tsurugi (Base)
    * Hasumi (Base) (lock your fridges fellas)
    * Ichika (Base)
    * Mashiro (Base)
