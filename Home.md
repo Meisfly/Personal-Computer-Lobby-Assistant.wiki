@@ -29,11 +29,15 @@ And another thing, you're ugl- I MEAN I'll begin with each student's base charac
 * Justice Task Force / Justice Realization Committee
    * Tsurugi (Base) (lol I just noticed a little code problem a week after publishing this skin file my bad)
    * Hasumi (Base)
+   * Mashiro (Base) (her lobby4 line demotivated me lmao)
 
 ## Hopefully Next...
 * Seminar
    * Koyuki (Base) (needs sample of her sprite expressions in game, either via a video or I obtain her card, this should be the case for characters I have to recreate despite them being on this list)
 * Justice Task Force / Justice Realization Committee 
    * Ichika (Base)
-   * Mashiro (Base)
- - Switched from Make-up Work Club to Justice Task Force due to the fact that I myself lack the units except for Hanako (Base), like Koyuki, I need at the least a video or the student herself of her lobby dialogue so I can properly replicate their expressions and see if certain lines are separate or not.
+* Make-up Work Club
+   * Hifumi (Base)
+   * Hanako (Base)
+   * Azusa (Base) ("Call Skullman 'Skullmid' and your skull is gonna be midway through your torso in a minute" - redditor on r/bluearchive #69420, also hello r/bluearchive :D :wave: :wave:)
+   * Koharu (Base) (NOLEWDORDEATH)
